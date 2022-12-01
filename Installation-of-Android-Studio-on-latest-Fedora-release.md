@@ -19,6 +19,8 @@ tar -xvzf android-studio-*-linux.tar.gz
 sudo ./android-studio/bin/studio.sh
 ```
 Now you will be able complete the installation
+
+
 ---
 
 ## Starting Android Studio from commandline
