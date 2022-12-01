@@ -14,18 +14,13 @@ wget https://dl.google.com/android/repository/commandlinetools-linux-9123335_lat
 ```
 tar -xvzf android-studio-*-linux.tar.gz
 ```
-## Step 04 - Install Android Studio using installation shell script inside bin folder
+## Step 04 - Run the Android Studio using installation shell script inside bin folder
 ```
 sudo ./android-studio/bin/studio.sh
 ```
-Now you will be able complete the installation
 
 
 ---
 
-## Starting Android Studio from commandline
-```
-android-studio
-```
 
 
